@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Новая запись</h2>
+
+<form method="POST">
+    <p>
+        <label>Заголовок:</label><br>
+        <input type="text" name="title" required size="50">
+    </p>
+    <p>
+        <label>Текст:</label><br>
+        <textarea name="content" rows="10" cols="50" required></textarea>
+    </p>
+    <p>
+        <button type="submit">Сохранить</button>
+        <a href="/">Отмена</a>
+    </p>
+</form>
+{% endblock %}

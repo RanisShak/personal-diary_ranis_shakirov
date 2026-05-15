@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>{{ entry.title }}</h2>
+<p class="date">{{ entry.date }}</p>
+<div class="content">
+    {{ entry.content }}
+</div>
+<p>
+    <a href="/edit/{{ entry.id }}">Редактировать</a>
+    <form action="/delete/{{ entry.id }}" method="POST" style="display:inline;">
+        <button type="submit" onclick="return confirm('Удалить?')">Удалить</button>
+    </form>
+    <a href="/">На главную</a>
+</p>
+{% endblock %}
